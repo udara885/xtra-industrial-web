@@ -20,12 +20,142 @@ nav {
 nav i {
   color: var(--secondary-color);
   background: white;
-  padding: 10px;
+  padding: 20px;
 }
 nav img {
   width: 140px;
 }
 /* main */
+.slide-container {
+  position: relative;
+  width: 300vw;
+  animation: 10s slide infinite;
+  display: flex;
+}
+.slide-1,
+.slide-2,
+.slide-3 {
+  width: 100vw;
+  height: 260px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 0 10px;
+}
+.slide-1 {
+  background-image: url(https://xtratheme.com/elementor/industrial/wp-content/uploads/sites/2/2018/09/industrial-slider-1-1-100x50.jpg);
+  display: flex;
+  align-items: center;
+}
+.slide-2 {
+  background-image: url(https://xtratheme.com/elementor/industrial/wp-content/uploads/sites/2/2018/09/slider-industrial-2-100x50.jpg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.slide-3 {
+  background-image: url(https://xtratheme.com/elementor/industrial/wp-content/uploads/sites/2/2018/09/slider-industrial-3-1-100x50.jpg);
+}
+main {
+  overflow: hidden;
+}
+.slide-1 div {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 8px;
+  margin-left: 12px;
+}
+.slide-1 > div h3 {
+  font-size: 27px;
+  font-weight: bold;
+  color: white;
+}
+.slide-1 > div span {
+  font-size: 11px;
+  color: var(--primary-color);
+}
+.slide-1 > div p {
+  font-size: 9px;
+  color: white;
+  width: 50%;
+}
+.slide-1 > div button {
+  color: var(--secondary-color);
+  border: none;
+  padding: 11px 24px;
+}
+.slide-2 div {
+  text-align: center;
+  width: 200px;
+  border: 4px solid var(--primary-color);
+  padding: 10px 20px;
+}
+.slide-2 div span {
+  font-size: 16px;
+  color: white;
+  font-weight: bold;
+}
+.slide-3 > div {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.slide-3 > div > div:first-child {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  padding: 13px 20px;
+}
+.slide-3 > div > div:nth-child(2) {
+  background-color: var(--secondary-color);
+  color: white;
+  font-size: 27px;
+  font-weight: bold;
+  padding: 13px 20px;
+}
+.slide-3 p {
+  color: #d6d6d6;
+  text-align: center;
+  font-size: 13px;
+}
+@keyframes slide {
+  0% {
+    left: 0%;
+  }
+  10% {
+    left: 0%;
+  }
+  20% {
+    left: 0%;
+  }
+  30% {
+    left: 0%;
+  }
+  40% {
+    left: -100%;
+  }
+  50% {
+    left: -100%;
+  }
+  60% {
+    left: -100%;
+  }
+  70% {
+    left: -100%;
+  }
+  80% {
+    left: -200%;
+  }
+  90% {
+    left: -200%;
+  }
+  100% {
+    left: -200%;
+  }
+}
 /* aim section */
 .aim {
   background-color: var(--primary-color);
@@ -42,7 +172,6 @@ nav img {
   font-size: 27px;
 }
 .aim-title span {
-  color: var(--secondary-color);
   display: inline-block;
   width: 60px;
   border-bottom: 4px solid var(--secondary-color);
@@ -278,8 +407,8 @@ nav img {
   align-items: center;
   justify-content: center;
   position: absolute;
-  left: 35%;
-  top: -50px;
+  left: 50%;
+  transform: translate(-50%, -75%);
 }
 .quality > div > div img {
   width: 64px;
@@ -356,22 +485,37 @@ nav img {
   left: 30px;
   top: -40px;
 }
-.faq > div:nth-child(2) {
+.accordian {
   padding-top: 300px;
   display: flex;
   flex-direction: column;
   gap: 12px;
+  margin: 0 20px;
 }
-.faq > div:nth-child(2) div {
+.accordian-btn {
   background-color: var(--secondary-color);
   color: white;
   font-size: 14px;
-  margin: 0 20px;
+  padding: 16px 20px;
+  height: 74px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 16px 20px;
-  height: 74px;
+}
+.accordian-btn.expand{
+  
+}
+.accordian-content {
+  padding: 0 20px;
+  background-color: white;
+  border: 1px solid var(--secondary-color);
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.accordian-content.show {
+  max-height: max-content;
+  padding: 20px;
 }
 /* news */
 .news {
@@ -472,45 +616,139 @@ nav img {
   transform: translate(-40%, -50%);
   background-color: var(--primary-color);
 }
-.testimonial-right i{
+.testimonial-right i {
   position: absolute;
   color: var(--secondary-color);
   left: 10px;
 }
-.testimonial-left i{
+.testimonial-left i {
   position: absolute;
   color: var(--secondary-color);
   right: 10px;
 }
 /* brands */
-.brands{
+.brands {
   background-color: var(--primary-color);
   height: 160px;
   overflow: hidden;
   display: flex;
   align-items: center;
 }
-.track{
+.track {
   display: flex;
-  gap:40px;
+  gap: 40px;
   width: max-content;
   animation: scroll 20s linear infinite;
 }
-.brands img{
+.brands img {
   height: 80px;
   object-fit: contain;
 }
 @keyframes scroll {
-  from{
+  from {
     transform: translateX(0);
-  }to{
+  }
+  to {
     transform: translateX(-50%);
   }
 }
 /* footer */
-footer>div:first-child{
+footer {
+  text-align: center;
+}
+footer > div:first-child {
   background-image: url(https://xtratheme.com/elementor/industrial/wp-content/uploads/sites/2/2018/09/footer.jpg);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+  padding: 50px 20px 30px 20px;
+  border-bottom: 8px solid var(--primary-color);
+}
+footer h6 {
+  font-size: 20px;
+  color: var(--primary-color);
+}
+footer p {
+  text-align: left;
+  color: rgba(255, 255, 255, 0.75);
+}
+.footer-title span {
+  border-bottom: 1px solid var(--primary-color);
+  width: 20px;
+  display: inline-block;
+}
+.footer-title {
+  margin-bottom: 10px;
+}
+.contact-details > li {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.contact-details > li div {
+  background-color: var(--primary-color);
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+}
+.contact-details > li span {
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
+.contact-details > li i {
+  color: var(--secondary-color);
+}
+.contact-details {
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 8px;
+}
+.links li {
+  color: rgba(255, 255, 255, 0.72);
+  list-style-type: none;
+  margin-bottom: 8px;
+}
+.links li i {
+  color: #636363;
+  margin-right: 4px;
+}
+footer > div:last-child {
+  background-color: var(--secondary-color);
+  padding-top: 30px;
+  padding-bottom: 60px;
+}
+footer > div:last-child > span {
+  color: rgba(255, 255, 255, 0.6);
+  display: block;
+  margin-bottom: 30px;
+}
+footer > div:last-child pre {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+}
+.fa-arrow-up {
+  background-color: white;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px;
+}
+.chat {
+  background-color: #ffbb00;
+  width: 104px;
+  font-size: 24px;
+  color: #3a3a3a;
+  text-align: center;
+  padding: 8px 10px;
+  position: fixed;
+  bottom: 20px;
+  left: 10px;
 }
