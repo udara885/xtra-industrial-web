@@ -10,7 +10,13 @@
       href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <title>Industrial WordPress Theme - Xtra WordPress Theme</title>
   </head>
   <body>
@@ -22,14 +28,18 @@
           loading="lazy"
         />
         <div class="header-icons">
-          <i class="fa-solid fa-phone-volume"></i>
-          <i class="fa-solid fa-bars"></i>
+          <div>
+            <i class="fa-solid fa-phone-volume"></i>
+          </div>
+          <div>
+            <i class="fa-solid fa-bars"></i>
+          </div>
         </div>
       </nav>
     </header>
     <main>
       <div class="slide-container">
-        <div class="slide-1">
+        <!-- <div class="slide-1">
           <div>
             <h3>INDUSTRIAL</h3>
             <span>Normal Speed Meets Every Need</span>
@@ -39,12 +49,12 @@
             </p>
             <button>Get a Free Quote</button>
           </div>
-        </div>
-        <div class="slide-2">
+        </div> -->
+        <!--<div class="slide-2">
           <div>
             <span>WHAT YOU DON'T KNOW ABOUT SAFETY COULD HURT YOU </span>
           </div>
-        </div>
+        </div>-->
         <div class="slide-3">
           <div>
             <div>WHAT'S IT WORTH</div>
@@ -418,21 +428,39 @@
       </div>
     </section>
     <section class="testimonials">
-      <div>
-        <i class="fa-solid fa-quote-right"></i>
-        <p>
-          I just made a public announcement here at the office that if there was
-          such a award for Vendoe of the Year, you would receive it. We would
-          all vote for you. Very demanding HUGE customer, and you have just went
-          above and beyond!
-        </p>
-        <img
-          src="https://xtratheme.com/elementor/industrial/wp-content/uploads/sites/2/2018/06/q2.jpg"
-          alt="person"
-          loading="lazy"
-        />
-        <h4>John Doe</h4>
-        <span>Businessman</span>
+      <div class="testimonial-container">
+        <div class="testimonial">
+          <i class="fa-solid fa-quote-right"></i>
+          <p>
+            I just made a public announcement here at the office that if there
+            was such a award for Vendoe of the Year, you would receive it. We
+            would all vote for you. Very demanding HUGE customer, and you have
+            just went above and beyond!
+          </p>
+          <img
+            src="https://xtratheme.com/elementor/industrial/wp-content/uploads/sites/2/2018/06/q2.jpg"
+            alt="person"
+            loading="lazy"
+          />
+          <h4>John Doe</h4>
+          <span>Businessman</span>
+        </div>
+        <div class="testimonial">
+          <i class="fa-solid fa-quote-right"></i>
+          <p>
+            I just made a public announcement here at the office that if there
+            was such a award for Vendoe of the Year, you would receive it. We
+            would all vote for you. Very demanding HUGE customer, and you have
+            just went above and beyond!
+          </p>
+          <img
+            src="https://xtratheme.com/elementor/industrial/wp-content/uploads/sites/2/2018/06/q2.jpg"
+            alt="person"
+            loading="lazy"
+          />
+          <h4>John Doe</h4>
+          <span>Businessman</span>
+        </div>
       </div>
       <div class="testimonial-right">
         <i class="fa-solid fa-angle-right"></i>
@@ -610,11 +638,35 @@
         <pre>Privacy Policy   ___   Industrial Solutions</pre>
       </div>
     </footer>
-    <i class="fa-solid fa-arrow-up"></i>
-    <div class="chat">
+    <div class="arrow">
+      <i class="fa-solid fa-arrow-up"></i>
+    </div>
+    <!-- <div class="chat">
       <i class="fa-solid fa-comment"></i>
       Chat
-    </div>
+    </div> -->
+    <nav class="bottom-navbar">
+      <a href="#" class="nav-icon active">
+        <i class="fa-regular fa-house"></i>
+        <span>Home</span>
+      </a>
+      <a href="#" class="nav-icon">
+        <i class="fa-solid fa-box"></i>
+        <span>Services</span>
+      </a>
+      <a href="#" class="nav-icon">
+        <i class="fa-solid fa-bullhorn"></i>
+        <span>FAQ</span>
+      </a>
+      <a href="#" class="nav-icon">
+        <i class="fa-solid fa-phone-volume"></i>
+        <span>Call Us</span>
+      </a>
+      <a href="#" class="nav-icon">
+        <i class="fa-solid fa-envelope-open"></i>
+        <span>Contact</span>
+      </a>
+    </nav>
     <script src="script.js"></script>
   </body>
 </html>

@@ -12,3 +12,16 @@ btns.forEach(btn =>
     }
   }),
 );
+
+const testimonialLeftBtn = document.querySelector(".testimonial-left");
+const testimonial = document.querySelector(".testimonial-container");
+testimonialLeftBtn.addEventListener("click", () => {
+  testimonial.classList.remove("slide-right");
+  testimonial.classList.add("slide-left");
+});
+
+const testimonialRightBtn = document.querySelector(".testimonial-right");
+testimonialRightBtn.addEventListener("click", () => {
+  testimonial.classList.remove("slide-left");
+  testimonial.classList.add("slide-right");
+});
